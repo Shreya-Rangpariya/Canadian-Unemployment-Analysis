@@ -1,0 +1,1453 @@
+Date,Province,Unemployment_Rate
+2015-01-01,Canada,6.8
+2015-01-01,Newfoundland and Labrador,11.8
+2015-01-01,Prince Edward Island,10.8
+2015-01-01,Nova Scotia,8.9
+2015-01-01,New Brunswick,10.0
+2015-01-01,Quebec,7.6
+2015-01-01,Ontario,7.0
+2015-01-01,Manitoba,6.0
+2015-01-01,Saskatchewan,4.8
+2015-01-01,Alberta,4.7
+2015-01-01,British Columbia,5.7
+2015-02-01,Canada,6.9
+2015-02-01,Newfoundland and Labrador,12.3
+2015-02-01,Prince Edward Island,9.9
+2015-02-01,Nova Scotia,9.2
+2015-02-01,New Brunswick,10.0
+2015-02-01,Quebec,7.6
+2015-02-01,Ontario,7.0
+2015-02-01,Manitoba,5.5
+2015-02-01,Saskatchewan,5.1
+2015-02-01,Alberta,5.4
+2015-02-01,British Columbia,6.0
+2015-03-01,Canada,6.9
+2015-03-01,Newfoundland and Labrador,13.4
+2015-03-01,Prince Edward Island,11.1
+2015-03-01,Nova Scotia,9.5
+2015-03-01,New Brunswick,10.0
+2015-03-01,Quebec,7.8
+2015-03-01,Ontario,6.9
+2015-03-01,Manitoba,5.3
+2015-03-01,Saskatchewan,4.4
+2015-03-01,Alberta,5.6
+2015-03-01,British Columbia,5.9
+2015-04-01,Canada,7.0
+2015-04-01,Newfoundland and Labrador,13.5
+2015-04-01,Prince Edward Island,10.9
+2015-04-01,Nova Scotia,9.8
+2015-04-01,New Brunswick,10.1
+2015-04-01,Quebec,7.6
+2015-04-01,Ontario,6.9
+2015-04-01,Manitoba,5.4
+2015-04-01,Saskatchewan,4.4
+2015-04-01,Alberta,5.7
+2015-04-01,British Columbia,6.5
+2015-05-01,Canada,6.9
+2015-05-01,Newfoundland and Labrador,14.5
+2015-05-01,Prince Edward Island,11.0
+2015-05-01,Nova Scotia,9.1
+2015-05-01,New Brunswick,10.0
+2015-05-01,Quebec,7.9
+2015-05-01,Ontario,6.5
+2015-05-01,Manitoba,5.7
+2015-05-01,Saskatchewan,5.0
+2015-05-01,Alberta,6.3
+2015-05-01,British Columbia,6.0
+2015-06-01,Canada,6.9
+2015-06-01,Newfoundland and Labrador,12.5
+2015-06-01,Prince Edward Island,11.3
+2015-06-01,Nova Scotia,8.5
+2015-06-01,New Brunswick,11.2
+2015-06-01,Quebec,8.1
+2015-06-01,Ontario,6.6
+2015-06-01,Manitoba,5.2
+2015-06-01,Saskatchewan,4.8
+2015-06-01,Alberta,6.2
+2015-06-01,British Columbia,5.9
+2015-07-01,Canada,7.0
+2015-07-01,Newfoundland and Labrador,12.1
+2015-07-01,Prince Edward Island,11.5
+2015-07-01,Nova Scotia,8.3
+2015-07-01,New Brunswick,11.4
+2015-07-01,Quebec,7.7
+2015-07-01,Ontario,6.8
+2015-07-01,Manitoba,5.8
+2015-07-01,Saskatchewan,5.5
+2015-07-01,Alberta,5.9
+2015-07-01,British Columbia,6.3
+2015-08-01,Canada,7.1
+2015-08-01,Newfoundland and Labrador,12.3
+2015-08-01,Prince Edward Island,11.3
+2015-08-01,Nova Scotia,8.3
+2015-08-01,New Brunswick,10.4
+2015-08-01,Quebec,7.9
+2015-08-01,Ontario,6.9
+2015-08-01,Manitoba,6.0
+2015-08-01,Saskatchewan,5.2
+2015-08-01,Alberta,6.1
+2015-08-01,British Columbia,6.1
+2015-09-01,Canada,7.1
+2015-09-01,Newfoundland and Labrador,13.9
+2015-09-01,Prince Edward Island,9.9
+2015-09-01,Nova Scotia,8.6
+2015-09-01,New Brunswick,9.4
+2015-09-01,Quebec,7.6
+2015-09-01,Ontario,6.9
+2015-09-01,Manitoba,5.7
+2015-09-01,Saskatchewan,5.3
+2015-09-01,Alberta,6.6
+2015-09-01,British Columbia,6.4
+2015-10-01,Canada,7.0
+2015-10-01,Newfoundland and Labrador,13.1
+2015-10-01,Prince Edward Island,10.0
+2015-10-01,Nova Scotia,7.9
+2015-10-01,New Brunswick,9.2
+2015-10-01,Quebec,7.6
+2015-10-01,Ontario,7.0
+2015-10-01,Manitoba,5.5
+2015-10-01,Saskatchewan,5.9
+2015-10-01,Alberta,6.3
+2015-10-01,British Columbia,6.1
+2015-11-01,Canada,7.1
+2015-11-01,Newfoundland and Labrador,13.5
+2015-11-01,Prince Edward Island,10.9
+2015-11-01,Nova Scotia,9.2
+2015-11-01,New Brunswick,9.0
+2015-11-01,Quebec,7.7
+2015-11-01,Ontario,6.9
+2015-11-01,Manitoba,6.1
+2015-11-01,Saskatchewan,5.9
+2015-11-01,Alberta,6.9
+2015-11-01,British Columbia,6.1
+2015-12-01,Canada,7.3
+2015-12-01,Newfoundland and Labrador,14.0
+2015-12-01,Prince Edward Island,10.0
+2015-12-01,Nova Scotia,9.1
+2015-12-01,New Brunswick,9.3
+2015-12-01,Quebec,7.8
+2015-12-01,Ontario,6.8
+2015-12-01,Manitoba,5.9
+2015-12-01,Saskatchewan,6.0
+2015-12-01,Alberta,7.1
+2015-12-01,British Columbia,6.8
+2016-01-01,Canada,7.2
+2016-01-01,Newfoundland and Labrador,14.5
+2016-01-01,Prince Edward Island,10.1
+2016-01-01,Nova Scotia,9.1
+2016-01-01,New Brunswick,9.5
+2016-01-01,Quebec,7.8
+2016-01-01,Ontario,6.7
+2016-01-01,Manitoba,6.1
+2016-01-01,Saskatchewan,5.9
+2016-01-01,Alberta,7.5
+2016-01-01,British Columbia,6.7
+2016-02-01,Canada,7.3
+2016-02-01,Newfoundland and Labrador,14.1
+2016-02-01,Prince Edward Island,10.6
+2016-02-01,Nova Scotia,8.9
+2016-02-01,New Brunswick,10.1
+2016-02-01,Quebec,7.8
+2016-02-01,Ontario,6.8
+2016-02-01,Manitoba,5.9
+2016-02-01,Saskatchewan,6.1
+2016-02-01,Alberta,7.8
+2016-02-01,British Columbia,6.7
+2016-03-01,Canada,7.2
+2016-03-01,Newfoundland and Labrador,13.2
+2016-03-01,Prince Edward Island,10.2
+2016-03-01,Nova Scotia,8.8
+2016-03-01,New Brunswick,10.2
+2016-03-01,Quebec,7.9
+2016-03-01,Ontario,6.9
+2016-03-01,Manitoba,5.9
+2016-03-01,Saskatchewan,6.3
+2016-03-01,Alberta,7.3
+2016-03-01,British Columbia,6.2
+2016-04-01,Canada,7.3
+2016-04-01,Newfoundland and Labrador,12.8
+2016-04-01,Prince Edward Island,10.7
+2016-04-01,Nova Scotia,8.0
+2016-04-01,New Brunswick,9.5
+2016-04-01,Quebec,8.0
+2016-04-01,Ontario,7.2
+2016-04-01,Manitoba,6.0
+2016-04-01,Saskatchewan,6.7
+2016-04-01,Alberta,7.6
+2016-04-01,British Columbia,5.6
+2016-05-01,Canada,7.1
+2016-05-01,Newfoundland and Labrador,12.2
+2016-05-01,Prince Edward Island,10.7
+2016-05-01,Nova Scotia,8.8
+2016-05-01,New Brunswick,10.0
+2016-05-01,Quebec,7.4
+2016-05-01,Ontario,6.5
+2016-05-01,Manitoba,6.0
+2016-05-01,Saskatchewan,6.1
+2016-05-01,Alberta,8.3
+2016-05-01,British Columbia,5.8
+2016-06-01,Canada,7.0
+2016-06-01,Newfoundland and Labrador,11.9
+2016-06-01,Prince Edward Island,10.9
+2016-06-01,Nova Scotia,8.0
+2016-06-01,New Brunswick,9.8
+2016-06-01,Quebec,7.2
+2016-06-01,Ontario,6.5
+2016-06-01,Manitoba,6.2
+2016-06-01,Saskatchewan,6.4
+2016-06-01,Alberta,8.2
+2016-06-01,British Columbia,5.9
+2016-07-01,Canada,7.0
+2016-07-01,Newfoundland and Labrador,12.9
+2016-07-01,Prince Edward Island,9.6
+2016-07-01,Nova Scotia,8.5
+2016-07-01,New Brunswick,9.9
+2016-07-01,Quebec,7.2
+2016-07-01,Ontario,6.3
+2016-07-01,Manitoba,6.3
+2016-07-01,Saskatchewan,6.2
+2016-07-01,Alberta,8.9
+2016-07-01,British Columbia,5.7
+2016-08-01,Canada,6.9
+2016-08-01,Newfoundland and Labrador,12.8
+2016-08-01,Prince Edward Island,12.3
+2016-08-01,Nova Scotia,8.3
+2016-08-01,New Brunswick,9.5
+2016-08-01,Quebec,6.9
+2016-08-01,Ontario,6.5
+2016-08-01,Manitoba,6.0
+2016-08-01,Saskatchewan,6.4
+2016-08-01,Alberta,8.4
+2016-08-01,British Columbia,5.7
+2016-09-01,Canada,7.0
+2016-09-01,Newfoundland and Labrador,13.6
+2016-09-01,Prince Edward Island,11.7
+2016-09-01,Nova Scotia,8.2
+2016-09-01,New Brunswick,9.9
+2016-09-01,Quebec,6.8
+2016-09-01,Ontario,6.5
+2016-09-01,Manitoba,6.4
+2016-09-01,Saskatchewan,6.8
+2016-09-01,Alberta,8.5
+2016-09-01,British Columbia,6.1
+2016-10-01,Canada,6.9
+2016-10-01,Newfoundland and Labrador,14.8
+2016-10-01,Prince Edward Island,12.3
+2016-10-01,Nova Scotia,7.9
+2016-10-01,New Brunswick,10.0
+2016-10-01,Quebec,6.6
+2016-10-01,Ontario,6.4
+2016-10-01,Manitoba,6.1
+2016-10-01,Saskatchewan,7.0
+2016-10-01,Alberta,8.5
+2016-10-01,British Columbia,6.2
+2016-11-01,Canada,6.8
+2016-11-01,Newfoundland and Labrador,14.9
+2016-11-01,Prince Edward Island,11.3
+2016-11-01,Nova Scotia,8.2
+2016-11-01,New Brunswick,9.3
+2016-11-01,Quebec,6.2
+2016-11-01,Ontario,6.3
+2016-11-01,Manitoba,5.8
+2016-11-01,Saskatchewan,7.1
+2016-11-01,Alberta,8.8
+2016-11-01,British Columbia,6.2
+2016-12-01,Canada,6.9
+2016-12-01,Newfoundland and Labrador,14.8
+2016-12-01,Prince Edward Island,10.8
+2016-12-01,Nova Scotia,8.6
+2016-12-01,New Brunswick,9.2
+2016-12-01,Quebec,6.6
+2016-12-01,Ontario,6.5
+2016-12-01,Manitoba,5.8
+2016-12-01,Saskatchewan,6.4
+2016-12-01,Alberta,8.6
+2016-12-01,British Columbia,6.2
+2017-01-01,Canada,6.9
+2017-01-01,Newfoundland and Labrador,14.5
+2017-01-01,Prince Edward Island,9.5
+2017-01-01,Nova Scotia,8.4
+2017-01-01,New Brunswick,8.6
+2017-01-01,Quebec,6.5
+2017-01-01,Ontario,6.6
+2017-01-01,Manitoba,6.0
+2017-01-01,Saskatchewan,6.9
+2017-01-01,Alberta,8.6
+2017-01-01,British Columbia,5.6
+2017-02-01,Canada,6.6
+2017-02-01,Newfoundland and Labrador,14.7
+2017-02-01,Prince Edward Island,10.4
+2017-02-01,Nova Scotia,8.6
+2017-02-01,New Brunswick,8.6
+2017-02-01,Quebec,6.4
+2017-02-01,Ontario,6.3
+2017-02-01,Manitoba,5.8
+2017-02-01,Saskatchewan,6.2
+2017-02-01,Alberta,8.1
+2017-02-01,British Columbia,5.4
+2017-03-01,Canada,6.7
+2017-03-01,Newfoundland and Labrador,15.5
+2017-03-01,Prince Edward Island,10.1
+2017-03-01,Nova Scotia,9.2
+2017-03-01,New Brunswick,8.6
+2017-03-01,Quebec,6.0
+2017-03-01,Ontario,6.3
+2017-03-01,Manitoba,5.7
+2017-03-01,Saskatchewan,6.3
+2017-03-01,Alberta,8.6
+2017-03-01,British Columbia,5.6
+2017-04-01,Canada,6.5
+2017-04-01,Newfoundland and Labrador,14.8
+2017-04-01,Prince Edward Island,10.1
+2017-04-01,Nova Scotia,8.8
+2017-04-01,New Brunswick,9.0
+2017-04-01,Quebec,6.3
+2017-04-01,Ontario,6.0
+2017-04-01,Manitoba,5.4
+2017-04-01,Saskatchewan,6.2
+2017-04-01,Alberta,8.2
+2017-04-01,British Columbia,5.4
+2017-05-01,Canada,6.6
+2017-05-01,Newfoundland and Labrador,15.2
+2017-05-01,Prince Edward Island,10.4
+2017-05-01,Nova Scotia,8.5
+2017-05-01,New Brunswick,8.8
+2017-05-01,Quebec,6.1
+2017-05-01,Ontario,6.4
+2017-05-01,Manitoba,5.2
+2017-05-01,Saskatchewan,6.6
+2017-05-01,Alberta,8.4
+2017-05-01,British Columbia,5.4
+2017-06-01,Canada,6.5
+2017-06-01,Newfoundland and Labrador,15.4
+2017-06-01,Prince Edward Island,10.2
+2017-06-01,Nova Scotia,9.0
+2017-06-01,New Brunswick,8.3
+2017-06-01,Quebec,6.2
+2017-06-01,Ontario,6.2
+2017-06-01,Manitoba,5.1
+2017-06-01,Saskatchewan,6.4
+2017-06-01,Alberta,7.8
+2017-06-01,British Columbia,5.2
+2017-07-01,Canada,6.3
+2017-07-01,Newfoundland and Labrador,15.3
+2017-07-01,Prince Edward Island,10.1
+2017-07-01,Nova Scotia,8.2
+2017-07-01,New Brunswick,7.0
+2017-07-01,Quebec,5.9
+2017-07-01,Ontario,6.0
+2017-07-01,Manitoba,4.8
+2017-07-01,Saskatchewan,6.8
+2017-07-01,Alberta,8.0
+2017-07-01,British Columbia,5.0
+2017-08-01,Canada,6.2
+2017-08-01,Newfoundland and Labrador,15.0
+2017-08-01,Prince Edward Island,9.2
+2017-08-01,Nova Scotia,8.5
+2017-08-01,New Brunswick,8.1
+2017-08-01,Quebec,6.2
+2017-08-01,Ontario,5.5
+2017-08-01,Manitoba,4.8
+2017-08-01,Saskatchewan,6.2
+2017-08-01,Alberta,8.4
+2017-08-01,British Columbia,5.2
+2017-09-01,Canada,6.2
+2017-09-01,Newfoundland and Labrador,15.0
+2017-09-01,Prince Edward Island,10.7
+2017-09-01,Nova Scotia,9.1
+2017-09-01,New Brunswick,8.0
+2017-09-01,Quebec,5.9
+2017-09-01,Ontario,5.8
+2017-09-01,Manitoba,5.3
+2017-09-01,Saskatchewan,6.3
+2017-09-01,Alberta,7.5
+2017-09-01,British Columbia,5.3
+2017-10-01,Canada,6.3
+2017-10-01,Newfoundland and Labrador,15.0
+2017-10-01,Prince Edward Island,11.4
+2017-10-01,Nova Scotia,8.7
+2017-10-01,New Brunswick,8.3
+2017-10-01,Quebec,6.1
+2017-10-01,Ontario,5.8
+2017-10-01,Manitoba,5.1
+2017-10-01,Saskatchewan,6.2
+2017-10-01,Alberta,7.7
+2017-10-01,British Columbia,5.5
+2017-11-01,Canada,6.2
+2017-11-01,Newfoundland and Labrador,15.1
+2017-11-01,Prince Edward Island,9.6
+2017-11-01,Nova Scotia,9.1
+2017-11-01,New Brunswick,8.6
+2017-11-01,Quebec,5.5
+2017-11-01,Ontario,5.9
+2017-11-01,Manitoba,5.5
+2017-11-01,Saskatchewan,6.4
+2017-11-01,Alberta,7.4
+2017-11-01,British Columbia,5.1
+2017-12-01,Canada,6.0
+2017-12-01,Newfoundland and Labrador,15.1
+2017-12-01,Prince Edward Island,10.2
+2017-12-01,Nova Scotia,8.2
+2017-12-01,New Brunswick,8.1
+2017-12-01,Quebec,5.3
+2017-12-01,Ontario,5.9
+2017-12-01,Manitoba,5.5
+2017-12-01,Saskatchewan,6.5
+2017-12-01,Alberta,7.2
+2017-12-01,British Columbia,4.9
+2018-01-01,Canada,5.9
+2018-01-01,Newfoundland and Labrador,15.1
+2018-01-01,Prince Edward Island,11.0
+2018-01-01,Nova Scotia,8.6
+2018-01-01,New Brunswick,8.9
+2018-01-01,Quebec,5.3
+2018-01-01,Ontario,5.7
+2018-01-01,Manitoba,5.7
+2018-01-01,Saskatchewan,5.8
+2018-01-01,Alberta,6.7
+2018-01-01,British Columbia,4.9
+2018-02-01,Canada,6.0
+2018-02-01,Newfoundland and Labrador,15.0
+2018-02-01,Prince Edward Island,10.1
+2018-02-01,Nova Scotia,8.7
+2018-02-01,New Brunswick,8.4
+2018-02-01,Quebec,5.9
+2018-02-01,Ontario,5.6
+2018-02-01,Manitoba,6.1
+2018-02-01,Saskatchewan,5.8
+2018-02-01,Alberta,6.5
+2018-02-01,British Columbia,5.0
+2018-03-01,Canada,5.8
+2018-03-01,Newfoundland and Labrador,14.8
+2018-03-01,Prince Edward Island,10.6
+2018-03-01,Nova Scotia,8.3
+2018-03-01,New Brunswick,8.2
+2018-03-01,Quebec,5.5
+2018-03-01,Ontario,5.6
+2018-03-01,Manitoba,6.4
+2018-03-01,Saskatchewan,6.1
+2018-03-01,Alberta,6.2
+2018-03-01,British Columbia,4.9
+2018-04-01,Canada,5.8
+2018-04-01,Newfoundland and Labrador,14.9
+2018-04-01,Prince Edward Island,11.8
+2018-04-01,Nova Scotia,7.3
+2018-04-01,New Brunswick,8.0
+2018-04-01,Quebec,5.4
+2018-04-01,Ontario,5.3
+2018-04-01,Manitoba,6.2
+2018-04-01,Saskatchewan,6.2
+2018-04-01,Alberta,6.8
+2018-04-01,British Columbia,5.0
+2018-05-01,Canada,5.9
+2018-05-01,Newfoundland and Labrador,14.5
+2018-05-01,Prince Edward Island,9.5
+2018-05-01,Nova Scotia,7.5
+2018-05-01,New Brunswick,7.9
+2018-05-01,Quebec,5.3
+2018-05-01,Ontario,5.8
+2018-05-01,Manitoba,6.2
+2018-05-01,Saskatchewan,6.6
+2018-05-01,Alberta,6.2
+2018-05-01,British Columbia,4.8
+2018-06-01,Canada,6.0
+2018-06-01,Newfoundland and Labrador,14.7
+2018-06-01,Prince Edward Island,9.0
+2018-06-01,Nova Scotia,7.9
+2018-06-01,New Brunswick,8.0
+2018-06-01,Quebec,5.4
+2018-06-01,Ontario,5.9
+2018-06-01,Manitoba,6.0
+2018-06-01,Saskatchewan,6.4
+2018-06-01,Alberta,6.6
+2018-06-01,British Columbia,4.9
+2018-07-01,Canada,5.9
+2018-07-01,Newfoundland and Labrador,15.0
+2018-07-01,Prince Edward Island,9.9
+2018-07-01,Nova Scotia,8.4
+2018-07-01,New Brunswick,7.7
+2018-07-01,Quebec,5.6
+2018-07-01,Ontario,5.5
+2018-07-01,Manitoba,6.0
+2018-07-01,Saskatchewan,6.3
+2018-07-01,Alberta,6.9
+2018-07-01,British Columbia,4.6
+2018-08-01,Canada,6.0
+2018-08-01,Newfoundland and Labrador,14.2
+2018-08-01,Prince Edward Island,9.6
+2018-08-01,Nova Scotia,8.3
+2018-08-01,New Brunswick,8.4
+2018-08-01,Quebec,5.8
+2018-08-01,Ontario,5.8
+2018-08-01,Manitoba,5.6
+2018-08-01,Saskatchewan,6.5
+2018-08-01,Alberta,6.7
+2018-08-01,British Columbia,4.7
+2018-09-01,Canada,5.8
+2018-09-01,Newfoundland and Labrador,12.7
+2018-09-01,Prince Edward Island,9.2
+2018-09-01,Nova Scotia,7.9
+2018-09-01,New Brunswick,7.9
+2018-09-01,Quebec,5.4
+2018-09-01,Ontario,5.7
+2018-09-01,Manitoba,5.7
+2018-09-01,Saskatchewan,6.5
+2018-09-01,Alberta,6.9
+2018-09-01,British Columbia,4.1
+2018-10-01,Canada,5.6
+2018-10-01,Newfoundland and Labrador,11.8
+2018-10-01,Prince Edward Island,9.1
+2018-10-01,Nova Scotia,7.6
+2018-10-01,New Brunswick,7.2
+2018-10-01,Quebec,5.0
+2018-10-01,Ontario,5.5
+2018-10-01,Manitoba,6.2
+2018-10-01,Saskatchewan,6.3
+2018-10-01,Alberta,6.8
+2018-10-01,British Columbia,4.2
+2018-11-01,Canada,5.7
+2018-11-01,Newfoundland and Labrador,12.3
+2018-11-01,Prince Edward Island,9.7
+2018-11-01,Nova Scotia,7.2
+2018-11-01,New Brunswick,8.1
+2018-11-01,Quebec,5.2
+2018-11-01,Ontario,5.7
+2018-11-01,Manitoba,5.8
+2018-11-01,Saskatchewan,5.4
+2018-11-01,Alberta,6.3
+2018-11-01,British Columbia,4.7
+2018-12-01,Canada,5.6
+2018-12-01,Newfoundland and Labrador,12.1
+2018-12-01,Prince Edward Island,10.3
+2018-12-01,Nova Scotia,7.1
+2018-12-01,New Brunswick,8.5
+2018-12-01,Quebec,5.2
+2018-12-01,Ontario,5.5
+2018-12-01,Manitoba,5.9
+2018-12-01,Saskatchewan,5.6
+2018-12-01,Alberta,6.4
+2018-12-01,British Columbia,4.5
+2019-01-01,Canada,5.7
+2019-01-01,Newfoundland and Labrador,11.7
+2019-01-01,Prince Edward Island,10.1
+2019-01-01,Nova Scotia,7.4
+2019-01-01,New Brunswick,8.2
+2019-01-01,Quebec,5.2
+2019-01-01,Ontario,5.6
+2019-01-01,Manitoba,5.9
+2019-01-01,Saskatchewan,5.5
+2019-01-01,Alberta,6.6
+2019-01-01,British Columbia,4.7
+2019-02-01,Canada,5.8
+2019-02-01,Newfoundland and Labrador,12.1
+2019-02-01,Prince Edward Island,9.9
+2019-02-01,Nova Scotia,7.1
+2019-02-01,New Brunswick,8.8
+2019-02-01,Quebec,5.2
+2019-02-01,Ontario,5.6
+2019-02-01,Manitoba,5.6
+2019-02-01,Saskatchewan,5.9
+2019-02-01,Alberta,7.3
+2019-02-01,British Columbia,4.6
+2019-03-01,Canada,5.8
+2019-03-01,Newfoundland and Labrador,12.3
+2019-03-01,Prince Edward Island,9.4
+2019-03-01,Nova Scotia,6.9
+2019-03-01,New Brunswick,8.1
+2019-03-01,Quebec,5.3
+2019-03-01,Ontario,5.9
+2019-03-01,Manitoba,5.3
+2019-03-01,Saskatchewan,5.1
+2019-03-01,Alberta,6.9
+2019-03-01,British Columbia,4.8
+2019-04-01,Canada,5.7
+2019-04-01,Newfoundland and Labrador,11.9
+2019-04-01,Prince Edward Island,9.2
+2019-04-01,Nova Scotia,7.4
+2019-04-01,New Brunswick,8.2
+2019-04-01,Quebec,4.8
+2019-04-01,Ontario,5.9
+2019-04-01,Manitoba,5.1
+2019-04-01,Saskatchewan,5.4
+2019-04-01,Alberta,6.5
+2019-04-01,British Columbia,4.7
+2019-05-01,Canada,5.5
+2019-05-01,Newfoundland and Labrador,12.4
+2019-05-01,Prince Edward Island,8.7
+2019-05-01,Nova Scotia,7.1
+2019-05-01,New Brunswick,7.7
+2019-05-01,Quebec,5.0
+2019-05-01,Ontario,5.2
+2019-05-01,Manitoba,5.1
+2019-05-01,Saskatchewan,5.3
+2019-05-01,Alberta,6.7
+2019-05-01,British Columbia,4.6
+2019-06-01,Canada,5.6
+2019-06-01,Newfoundland and Labrador,12.8
+2019-06-01,Prince Edward Island,9.3
+2019-06-01,Nova Scotia,7.1
+2019-06-01,New Brunswick,8.4
+2019-06-01,Quebec,4.9
+2019-06-01,Ontario,5.3
+2019-06-01,Manitoba,5.5
+2019-06-01,Saskatchewan,5.1
+2019-06-01,Alberta,6.7
+2019-06-01,British Columbia,4.8
+2019-07-01,Canada,5.7
+2019-07-01,Newfoundland and Labrador,12.7
+2019-07-01,Prince Edward Island,8.8
+2019-07-01,Nova Scotia,7.5
+2019-07-01,New Brunswick,9.2
+2019-07-01,Quebec,4.8
+2019-07-01,Ontario,5.7
+2019-07-01,Manitoba,5.8
+2019-07-01,Saskatchewan,5.6
+2019-07-01,Alberta,7.1
+2019-07-01,British Columbia,4.7
+2019-08-01,Canada,5.7
+2019-08-01,Newfoundland and Labrador,13.1
+2019-08-01,Prince Edward Island,9.0
+2019-08-01,Nova Scotia,8.0
+2019-08-01,New Brunswick,8.5
+2019-08-01,Quebec,4.6
+2019-08-01,Ontario,5.6
+2019-08-01,Manitoba,5.2
+2019-08-01,Saskatchewan,5.3
+2019-08-01,Alberta,7.6
+2019-08-01,British Columbia,5.0
+2019-09-01,Canada,5.6
+2019-09-01,Newfoundland and Labrador,11.4
+2019-09-01,Prince Edward Island,8.4
+2019-09-01,Nova Scotia,7.3
+2019-09-01,New Brunswick,8.0
+2019-09-01,Quebec,5.1
+2019-09-01,Ontario,5.5
+2019-09-01,Manitoba,5.0
+2019-09-01,Saskatchewan,5.5
+2019-09-01,Alberta,6.6
+2019-09-01,British Columbia,5.0
+2019-10-01,Canada,5.6
+2019-10-01,Newfoundland and Labrador,12.0
+2019-10-01,Prince Edward Island,7.9
+2019-10-01,Nova Scotia,7.8
+2019-10-01,New Brunswick,8.3
+2019-10-01,Quebec,5.1
+2019-10-01,Ontario,5.5
+2019-10-01,Manitoba,5.3
+2019-10-01,Saskatchewan,5.3
+2019-10-01,Alberta,6.7
+2019-10-01,British Columbia,4.9
+2019-11-01,Canada,5.9
+2019-11-01,Newfoundland and Labrador,12.3
+2019-11-01,Prince Edward Island,7.6
+2019-11-01,Nova Scotia,8.3
+2019-11-01,New Brunswick,7.9
+2019-11-01,Quebec,5.5
+2019-11-01,Ontario,5.5
+2019-11-01,Manitoba,5.6
+2019-11-01,Saskatchewan,6.4
+2019-11-01,Alberta,7.2
+2019-11-01,British Columbia,5.2
+2019-12-01,Canada,5.6
+2019-12-01,Newfoundland and Labrador,12.5
+2019-12-01,Prince Edward Island,7.6
+2019-12-01,Nova Scotia,8.1
+2019-12-01,New Brunswick,7.4
+2019-12-01,Quebec,5.0
+2019-12-01,Ontario,5.2
+2019-12-01,Manitoba,4.9
+2019-12-01,Saskatchewan,6.2
+2019-12-01,Alberta,7.0
+2019-12-01,British Columbia,4.9
+2020-01-01,Canada,5.5
+2020-01-01,Newfoundland and Labrador,11.9
+2020-01-01,Prince Edward Island,7.3
+2020-01-01,Nova Scotia,8.1
+2020-01-01,New Brunswick,7.8
+2020-01-01,Quebec,4.8
+2020-01-01,Ontario,5.2
+2020-01-01,Manitoba,5.2
+2020-01-01,Saskatchewan,5.9
+2020-01-01,Alberta,7.3
+2020-01-01,British Columbia,4.7
+2020-02-01,Canada,5.8
+2020-02-01,Newfoundland and Labrador,12.6
+2020-02-01,Prince Edward Island,8.2
+2020-02-01,Nova Scotia,8.6
+2020-02-01,New Brunswick,7.4
+2020-02-01,Quebec,4.5
+2020-02-01,Ontario,5.6
+2020-02-01,Manitoba,5.3
+2020-02-01,Saskatchewan,6.6
+2020-02-01,Alberta,7.4
+2020-02-01,British Columbia,5.4
+2020-03-01,Canada,8.5
+2020-03-01,Newfoundland and Labrador,11.6
+2020-03-01,Prince Edward Island,9.4
+2020-03-01,Nova Scotia,9.9
+2020-03-01,New Brunswick,9.2
+2020-03-01,Quebec,8.6
+2020-03-01,Ontario,8.5
+2020-03-01,Manitoba,6.6
+2020-03-01,Saskatchewan,7.3
+2020-03-01,Alberta,8.8
+2020-03-01,British Columbia,7.9
+2020-04-01,Canada,13.7
+2020-04-01,Newfoundland and Labrador,15.6
+2020-04-01,Prince Edward Island,11.5
+2020-04-01,Nova Scotia,12.8
+2020-04-01,New Brunswick,14.4
+2020-04-01,Quebec,18.2
+2020-04-01,Ontario,12.1
+2020-04-01,Manitoba,11.5
+2020-04-01,Saskatchewan,11.1
+2020-04-01,Alberta,13.1
+2020-04-01,British Columbia,11.9
+2020-05-01,Canada,14.2
+2020-05-01,Newfoundland and Labrador,17.8
+2020-05-01,Prince Edward Island,14.2
+2020-05-01,Nova Scotia,14.6
+2020-05-01,New Brunswick,13.9
+2020-05-01,Quebec,14.2
+2020-05-01,Ontario,14.2
+2020-05-01,Manitoba,11.9
+2020-05-01,Saskatchewan,12.2
+2020-05-01,Alberta,15.4
+2020-05-01,British Columbia,14.0
+2020-06-01,Canada,12.6
+2020-06-01,Newfoundland and Labrador,17.7
+2020-06-01,Prince Edward Island,14.8
+2020-06-01,Nova Scotia,13.8
+2020-06-01,New Brunswick,11.5
+2020-06-01,Quebec,11.0
+2020-06-01,Ontario,12.6
+2020-06-01,Manitoba,10.5
+2020-06-01,Saskatchewan,11.2
+2020-06-01,Alberta,15.3
+2020-06-01,British Columbia,12.8
+2020-07-01,Canada,10.9
+2020-07-01,Newfoundland and Labrador,17.3
+2020-07-01,Prince Edward Island,11.6
+2020-07-01,Nova Scotia,10.9
+2020-07-01,New Brunswick,10.4
+2020-07-01,Quebec,9.4
+2020-07-01,Ontario,11.4
+2020-07-01,Manitoba,8.8
+2020-07-01,Saskatchewan,9.2
+2020-07-01,Alberta,12.9
+2020-07-01,British Columbia,10.8
+2020-08-01,Canada,10.1
+2020-08-01,Newfoundland and Labrador,14.3
+2020-08-01,Prince Edward Island,10.0
+2020-08-01,Nova Scotia,10.0
+2020-08-01,New Brunswick,9.7
+2020-08-01,Quebec,8.4
+2020-08-01,Ontario,10.4
+2020-08-01,Manitoba,8.0
+2020-08-01,Saskatchewan,8.0
+2020-08-01,Alberta,12.5
+2020-08-01,British Columbia,10.5
+2020-09-01,Canada,9.1
+2020-09-01,Newfoundland and Labrador,15.0
+2020-09-01,Prince Edward Island,10.6
+2020-09-01,Nova Scotia,7.6
+2020-09-01,New Brunswick,11.3
+2020-09-01,Quebec,7.2
+2020-09-01,Ontario,9.6
+2020-09-01,Manitoba,7.5
+2020-09-01,Saskatchewan,6.9
+2020-09-01,Alberta,12.0
+2020-09-01,British Columbia,8.7
+2020-10-01,Canada,9.0
+2020-10-01,Newfoundland and Labrador,13.5
+2020-10-01,Prince Edward Island,10.5
+2020-10-01,Nova Scotia,8.7
+2020-10-01,New Brunswick,10.5
+2020-10-01,Quebec,7.6
+2020-10-01,Ontario,9.4
+2020-10-01,Manitoba,7.1
+2020-10-01,Saskatchewan,6.7
+2020-10-01,Alberta,11.6
+2020-10-01,British Columbia,8.2
+2020-11-01,Canada,8.6
+2020-11-01,Newfoundland and Labrador,13.3
+2020-11-01,Prince Edward Island,10.9
+2020-11-01,Nova Scotia,6.8
+2020-11-01,New Brunswick,9.9
+2020-11-01,Quebec,7.2
+2020-11-01,Ontario,9.0
+2020-11-01,Manitoba,7.8
+2020-11-01,Saskatchewan,7.2
+2020-11-01,Alberta,11.1
+2020-11-01,British Columbia,7.8
+2020-12-01,Canada,8.9
+2020-12-01,Newfoundland and Labrador,13.4
+2020-12-01,Prince Edward Island,10.6
+2020-12-01,Nova Scotia,8.5
+2020-12-01,New Brunswick,9.7
+2020-12-01,Quebec,6.8
+2020-12-01,Ontario,9.9
+2020-12-01,Manitoba,8.4
+2020-12-01,Saskatchewan,7.5
+2020-12-01,Alberta,10.7
+2020-12-01,British Columbia,7.6
+2021-01-01,Canada,9.2
+2021-01-01,Newfoundland and Labrador,12.2
+2021-01-01,Prince Edward Island,8.4
+2021-01-01,Nova Scotia,9.0
+2021-01-01,New Brunswick,8.8
+2021-01-01,Quebec,8.2
+2021-01-01,Ontario,10.2
+2021-01-01,Manitoba,8.2
+2021-01-01,Saskatchewan,7.0
+2021-01-01,Alberta,10.3
+2021-01-01,British Columbia,7.6
+2021-02-01,Canada,8.5
+2021-02-01,Newfoundland and Labrador,14.9
+2021-02-01,Prince Edward Island,9.9
+2021-02-01,Nova Scotia,8.5
+2021-02-01,New Brunswick,9.5
+2021-02-01,Quebec,6.6
+2021-02-01,Ontario,9.5
+2021-02-01,Manitoba,7.0
+2021-02-01,Saskatchewan,7.2
+2021-02-01,Alberta,9.9
+2021-02-01,British Columbia,7.3
+2021-03-01,Canada,7.7
+2021-03-01,Newfoundland and Labrador,12.9
+2021-03-01,Prince Edward Island,8.8
+2021-03-01,Nova Scotia,9.2
+2021-03-01,New Brunswick,9.4
+2021-03-01,Quebec,6.7
+2021-03-01,Ontario,7.8
+2021-03-01,Manitoba,6.9
+2021-03-01,Saskatchewan,7.0
+2021-03-01,Alberta,9.2
+2021-03-01,British Columbia,7.2
+2021-04-01,Canada,8.2
+2021-04-01,Newfoundland and Labrador,12.9
+2021-04-01,Prince Edward Island,9.7
+2021-04-01,Nova Scotia,8.4
+2021-04-01,New Brunswick,8.9
+2021-04-01,Quebec,6.7
+2021-04-01,Ontario,9.4
+2021-04-01,Manitoba,7.2
+2021-04-01,Saskatchewan,6.3
+2021-04-01,Alberta,8.8
+2021-04-01,British Columbia,7.0
+2021-05-01,Canada,8.3
+2021-05-01,Newfoundland and Labrador,13.1
+2021-05-01,Prince Edward Island,10.5
+2021-05-01,Nova Scotia,10.5
+2021-05-01,New Brunswick,9.3
+2021-05-01,Quebec,6.6
+2021-05-01,Ontario,9.4
+2021-05-01,Manitoba,6.9
+2021-05-01,Saskatchewan,6.5
+2021-05-01,Alberta,8.5
+2021-05-01,British Columbia,7.1
+2021-06-01,Canada,7.9
+2021-06-01,Newfoundland and Labrador,13.0
+2021-06-01,Prince Edward Island,12.4
+2021-06-01,Nova Scotia,8.7
+2021-06-01,New Brunswick,10.1
+2021-06-01,Quebec,6.2
+2021-06-01,Ontario,8.8
+2021-06-01,Manitoba,7.6
+2021-06-01,Saskatchewan,6.9
+2021-06-01,Alberta,8.8
+2021-06-01,British Columbia,6.6
+2021-07-01,Canada,7.4
+2021-07-01,Newfoundland and Labrador,13.2
+2021-07-01,Prince Edward Island,10.8
+2021-07-01,Nova Scotia,8.5
+2021-07-01,New Brunswick,9.5
+2021-07-01,Quebec,6.2
+2021-07-01,Ontario,7.9
+2021-07-01,Manitoba,6.1
+2021-07-01,Saskatchewan,6.8
+2021-07-01,Alberta,8.4
+2021-07-01,British Columbia,6.4
+2021-08-01,Canada,7.1
+2021-08-01,Newfoundland and Labrador,13.2
+2021-08-01,Prince Edward Island,10.8
+2021-08-01,Nova Scotia,8.0
+2021-08-01,New Brunswick,9.6
+2021-08-01,Quebec,5.7
+2021-08-01,Ontario,7.7
+2021-08-01,Manitoba,5.7
+2021-08-01,Saskatchewan,6.7
+2021-08-01,Alberta,8.0
+2021-08-01,British Columbia,6.5
+2021-09-01,Canada,7.0
+2021-09-01,Newfoundland and Labrador,14.0
+2021-09-01,Prince Edward Island,11.5
+2021-09-01,Nova Scotia,7.9
+2021-09-01,New Brunswick,9.6
+2021-09-01,Quebec,5.9
+2021-09-01,Ontario,7.4
+2021-09-01,Manitoba,5.7
+2021-09-01,Saskatchewan,6.4
+2021-09-01,Alberta,7.8
+2021-09-01,British Columbia,6.2
+2021-10-01,Canada,6.5
+2021-10-01,Newfoundland and Labrador,13.6
+2021-10-01,Prince Edward Island,9.6
+2021-10-01,Nova Scotia,7.9
+2021-10-01,New Brunswick,9.4
+2021-10-01,Quebec,5.3
+2021-10-01,Ontario,6.7
+2021-10-01,Manitoba,5.0
+2021-10-01,Saskatchewan,5.9
+2021-10-01,Alberta,7.8
+2021-10-01,British Columbia,5.6
+2021-11-01,Canada,6.1
+2021-11-01,Newfoundland and Labrador,11.0
+2021-11-01,Prince Edward Island,8.9
+2021-11-01,Nova Scotia,8.7
+2021-11-01,New Brunswick,8.4
+2021-11-01,Quebec,4.5
+2021-11-01,Ontario,6.5
+2021-11-01,Manitoba,5.2
+2021-11-01,Saskatchewan,5.5
+2021-11-01,Alberta,7.4
+2021-11-01,British Columbia,5.5
+2021-12-01,Canada,5.9
+2021-12-01,Newfoundland and Labrador,12.1
+2021-12-01,Prince Edward Island,8.5
+2021-12-01,Nova Scotia,7.5
+2021-12-01,New Brunswick,7.6
+2021-12-01,Quebec,4.6
+2021-12-01,Ontario,6.3
+2021-12-01,Manitoba,5.2
+2021-12-01,Saskatchewan,5.6
+2021-12-01,Alberta,6.9
+2021-12-01,British Columbia,5.3
+2022-01-01,Canada,6.4
+2022-01-01,Newfoundland and Labrador,13.6
+2022-01-01,Prince Edward Island,9.6
+2022-01-01,Nova Scotia,7.1
+2022-01-01,New Brunswick,8.4
+2022-01-01,Quebec,5.0
+2022-01-01,Ontario,7.4
+2022-01-01,Manitoba,5.0
+2022-01-01,Saskatchewan,5.4
+2022-01-01,Alberta,6.9
+2022-01-01,British Columbia,5.1
+2022-02-01,Canada,5.5
+2022-02-01,Newfoundland and Labrador,12.7
+2022-02-01,Prince Edward Island,9.6
+2022-02-01,Nova Scotia,6.5
+2022-02-01,New Brunswick,7.5
+2022-02-01,Quebec,4.4
+2022-02-01,Ontario,5.7
+2022-02-01,Manitoba,4.5
+2022-02-01,Saskatchewan,4.6
+2022-02-01,Alberta,6.6
+2022-02-01,British Columbia,4.8
+2022-03-01,Canada,5.4
+2022-03-01,Newfoundland and Labrador,13.3
+2022-03-01,Prince Edward Island,8.8
+2022-03-01,Nova Scotia,7.0
+2022-03-01,New Brunswick,7.2
+2022-03-01,Quebec,4.2
+2022-03-01,Ontario,5.4
+2022-03-01,Manitoba,4.6
+2022-03-01,Saskatchewan,4.9
+2022-03-01,Alberta,6.3
+2022-03-01,British Columbia,5.1
+2022-04-01,Canada,5.4
+2022-04-01,Newfoundland and Labrador,11.4
+2022-04-01,Prince Edward Island,8.3
+2022-04-01,Nova Scotia,6.1
+2022-04-01,New Brunswick,6.9
+2022-04-01,Quebec,4.4
+2022-04-01,Ontario,5.6
+2022-04-01,Manitoba,4.8
+2022-04-01,Saskatchewan,5.2
+2022-04-01,Alberta,6.1
+2022-04-01,British Columbia,4.9
+2022-05-01,Canada,5.2
+2022-05-01,Newfoundland and Labrador,10.2
+2022-05-01,Prince Edward Island,7.9
+2022-05-01,Nova Scotia,7.0
+2022-05-01,New Brunswick,7.3
+2022-05-01,Quebec,4.4
+2022-05-01,Ontario,5.4
+2022-05-01,Manitoba,4.5
+2022-05-01,Saskatchewan,4.6
+2022-05-01,Alberta,5.9
+2022-05-01,British Columbia,4.5
+2022-06-01,Canada,4.9
+2022-06-01,Newfoundland and Labrador,10.4
+2022-06-01,Prince Edward Island,5.9
+2022-06-01,Nova Scotia,6.5
+2022-06-01,New Brunswick,6.4
+2022-06-01,Quebec,4.3
+2022-06-01,Ontario,5.1
+2022-06-01,Manitoba,4.0
+2022-06-01,Saskatchewan,4.0
+2022-06-01,Alberta,5.2
+2022-06-01,British Columbia,4.6
+2022-07-01,Canada,4.8
+2022-07-01,Newfoundland and Labrador,10.8
+2022-07-01,Prince Edward Island,6.2
+2022-07-01,Nova Scotia,6.4
+2022-07-01,New Brunswick,7.4
+2022-07-01,Quebec,4.1
+2022-07-01,Ontario,5.1
+2022-07-01,Manitoba,3.9
+2022-07-01,Saskatchewan,4.1
+2022-07-01,Alberta,4.9
+2022-07-01,British Columbia,4.6
+2022-08-01,Canada,5.2
+2022-08-01,Newfoundland and Labrador,10.8
+2022-08-01,Prince Edward Island,7.5
+2022-08-01,Nova Scotia,7.5
+2022-08-01,New Brunswick,7.0
+2022-08-01,Quebec,4.3
+2022-08-01,Ontario,5.4
+2022-08-01,Manitoba,5.0
+2022-08-01,Saskatchewan,4.5
+2022-08-01,Alberta,5.6
+2022-08-01,British Columbia,4.6
+2022-09-01,Canada,5.1
+2022-09-01,Newfoundland and Labrador,10.0
+2022-09-01,Prince Edward Island,8.8
+2022-09-01,Nova Scotia,6.2
+2022-09-01,New Brunswick,6.5
+2022-09-01,Quebec,4.4
+2022-09-01,Ontario,5.5
+2022-09-01,Manitoba,4.6
+2022-09-01,Saskatchewan,4.3
+2022-09-01,Alberta,5.4
+2022-09-01,British Columbia,4.4
+2022-10-01,Canada,5.1
+2022-10-01,Newfoundland and Labrador,10.6
+2022-10-01,Prince Edward Island,6.6
+2022-10-01,Nova Scotia,6.8
+2022-10-01,New Brunswick,7.4
+2022-10-01,Quebec,4.0
+2022-10-01,Ontario,5.5
+2022-10-01,Manitoba,4.5
+2022-10-01,Saskatchewan,4.9
+2022-10-01,Alberta,5.5
+2022-10-01,British Columbia,4.6
+2022-11-01,Canada,5.0
+2022-11-01,Newfoundland and Labrador,10.3
+2022-11-01,Prince Edward Island,7.0
+2022-11-01,Nova Scotia,5.7
+2022-11-01,New Brunswick,7.0
+2022-11-01,Quebec,3.8
+2022-11-01,Ontario,5.6
+2022-11-01,Manitoba,4.2
+2022-11-01,Saskatchewan,4.4
+2022-11-01,Alberta,5.7
+2022-11-01,British Columbia,4.4
+2022-12-01,Canada,5.0
+2022-12-01,Newfoundland and Labrador,9.6
+2022-12-01,Prince Edward Island,5.7
+2022-12-01,Nova Scotia,6.3
+2022-12-01,New Brunswick,7.5
+2022-12-01,Quebec,4.1
+2022-12-01,Ontario,5.3
+2022-12-01,Manitoba,4.5
+2022-12-01,Saskatchewan,4.3
+2022-12-01,Alberta,5.7
+2022-12-01,British Columbia,4.2
+2023-01-01,Canada,5.1
+2023-01-01,Newfoundland and Labrador,10.9
+2023-01-01,Prince Edward Island,7.5
+2023-01-01,Nova Scotia,5.4
+2023-01-01,New Brunswick,7.1
+2023-01-01,Quebec,4.3
+2023-01-01,Ontario,5.3
+2023-01-01,Manitoba,4.6
+2023-01-01,Saskatchewan,4.3
+2023-01-01,Alberta,6.1
+2023-01-01,British Columbia,4.5
+2023-02-01,Canada,5.2
+2023-02-01,Newfoundland and Labrador,10.0
+2023-02-01,Prince Edward Island,7.0
+2023-02-01,Nova Scotia,5.9
+2023-02-01,New Brunswick,6.1
+2023-02-01,Quebec,4.3
+2023-02-01,Ontario,5.2
+2023-02-01,Manitoba,4.9
+2023-02-01,Saskatchewan,4.4
+2023-02-01,Alberta,6.1
+2023-02-01,British Columbia,5.3
+2023-03-01,Canada,5.1
+2023-03-01,Newfoundland and Labrador,10.4
+2023-03-01,Prince Edward Island,6.9
+2023-03-01,Nova Scotia,5.9
+2023-03-01,New Brunswick,5.9
+2023-03-01,Quebec,4.2
+2023-03-01,Ontario,5.3
+2023-03-01,Manitoba,4.7
+2023-03-01,Saskatchewan,4.7
+2023-03-01,Alberta,5.9
+2023-03-01,British Columbia,4.6
+2023-04-01,Canada,5.1
+2023-04-01,Newfoundland and Labrador,9.8
+2023-04-01,Prince Edward Island,7.6
+2023-04-01,Nova Scotia,6.3
+2023-04-01,New Brunswick,6.5
+2023-04-01,Quebec,4.2
+2023-04-01,Ontario,5.0
+2023-04-01,Manitoba,4.9
+2023-04-01,Saskatchewan,4.7
+2023-04-01,Alberta,5.9
+2023-04-01,British Columbia,5.1
+2023-05-01,Canada,5.2
+2023-05-01,Newfoundland and Labrador,10.2
+2023-05-01,Prince Edward Island,7.2
+2023-05-01,Nova Scotia,6.1
+2023-05-01,New Brunswick,6.3
+2023-05-01,Quebec,4.1
+2023-05-01,Ontario,5.5
+2023-05-01,Manitoba,5.0
+2023-05-01,Saskatchewan,4.5
+2023-05-01,Alberta,5.7
+2023-05-01,British Columbia,5.0
+2023-06-01,Canada,5.4
+2023-06-01,Newfoundland and Labrador,9.2
+2023-06-01,Prince Edward Island,8.1
+2023-06-01,Nova Scotia,6.5
+2023-06-01,New Brunswick,6.6
+2023-06-01,Quebec,4.2
+2023-06-01,Ontario,5.6
+2023-06-01,Manitoba,4.8
+2023-06-01,Saskatchewan,5.0
+2023-06-01,Alberta,5.9
+2023-06-01,British Columbia,5.5
+2023-07-01,Canada,5.4
+2023-07-01,Newfoundland and Labrador,9.1
+2023-07-01,Prince Edward Island,7.6
+2023-07-01,Nova Scotia,7.5
+2023-07-01,New Brunswick,6.3
+2023-07-01,Quebec,4.4
+2023-07-01,Ontario,5.6
+2023-07-01,Manitoba,5.0
+2023-07-01,Saskatchewan,5.2
+2023-07-01,Alberta,5.9
+2023-07-01,British Columbia,5.5
+2023-08-01,Canada,5.4
+2023-08-01,Newfoundland and Labrador,8.6
+2023-08-01,Prince Edward Island,7.7
+2023-08-01,Nova Scotia,6.8
+2023-08-01,New Brunswick,7.5
+2023-08-01,Quebec,4.3
+2023-08-01,Ontario,5.8
+2023-08-01,Manitoba,5.4
+2023-08-01,Saskatchewan,5.4
+2023-08-01,Alberta,5.5
+2023-08-01,British Columbia,5.2
+2023-09-01,Canada,5.5
+2023-09-01,Newfoundland and Labrador,9.4
+2023-09-01,Prince Edward Island,6.6
+2023-09-01,Nova Scotia,7.1
+2023-09-01,New Brunswick,7.2
+2023-09-01,Quebec,4.5
+2023-09-01,Ontario,5.8
+2023-09-01,Manitoba,5.2
+2023-09-01,Saskatchewan,4.8
+2023-09-01,Alberta,5.3
+2023-09-01,British Columbia,5.4
+2023-10-01,Canada,5.7
+2023-10-01,Newfoundland and Labrador,9.9
+2023-10-01,Prince Edward Island,6.2
+2023-10-01,Nova Scotia,6.5
+2023-10-01,New Brunswick,6.7
+2023-10-01,Quebec,4.9
+2023-10-01,Ontario,6.2
+2023-10-01,Manitoba,5.1
+2023-10-01,Saskatchewan,4.3
+2023-10-01,Alberta,5.8
+2023-10-01,British Columbia,5.3
+2023-11-01,Canada,5.8
+2023-11-01,Newfoundland and Labrador,9.8
+2023-11-01,Prince Edward Island,7.6
+2023-11-01,Nova Scotia,6.7
+2023-11-01,New Brunswick,6.6
+2023-11-01,Quebec,5.1
+2023-11-01,Ontario,6.1
+2023-11-01,Manitoba,4.9
+2023-11-01,Saskatchewan,4.9
+2023-11-01,Alberta,6.0
+2023-11-01,British Columbia,5.4
+2023-12-01,Canada,5.8
+2023-12-01,Newfoundland and Labrador,10.3
+2023-12-01,Prince Edward Island,7.8
+2023-12-01,Nova Scotia,6.0
+2023-12-01,New Brunswick,6.3
+2023-12-01,Quebec,4.8
+2023-12-01,Ontario,6.2
+2023-12-01,Manitoba,4.2
+2023-12-01,Saskatchewan,4.8
+2023-12-01,Alberta,6.5
+2023-12-01,British Columbia,5.6
+2024-01-01,Canada,5.7
+2024-01-01,Newfoundland and Labrador,10.0
+2024-01-01,Prince Edward Island,7.3
+2024-01-01,Nova Scotia,7.1
+2024-01-01,New Brunswick,7.1
+2024-01-01,Quebec,4.7
+2024-01-01,Ontario,6.1
+2024-01-01,Manitoba,4.2
+2024-01-01,Saskatchewan,4.8
+2024-01-01,Alberta,6.4
+2024-01-01,British Columbia,5.3
+2024-02-01,Canada,5.9
+2024-02-01,Newfoundland and Labrador,10.0
+2024-02-01,Prince Edward Island,7.0
+2024-02-01,Nova Scotia,6.1
+2024-02-01,New Brunswick,6.9
+2024-02-01,Quebec,4.9
+2024-02-01,Ontario,6.6
+2024-02-01,Manitoba,4.7
+2024-02-01,Saskatchewan,5.0
+2024-02-01,Alberta,6.3
+2024-02-01,British Columbia,5.2
+2024-03-01,Canada,6.1
+2024-03-01,Newfoundland and Labrador,10.1
+2024-03-01,Prince Edward Island,7.7
+2024-03-01,Nova Scotia,6.6
+2024-03-01,New Brunswick,8.0
+2024-03-01,Quebec,4.9
+2024-03-01,Ontario,6.8
+2024-03-01,Manitoba,5.3
+2024-03-01,Saskatchewan,5.4
+2024-03-01,Alberta,6.5
+2024-03-01,British Columbia,5.6
+2024-04-01,Canada,6.2
+2024-04-01,Newfoundland and Labrador,9.6
+2024-04-01,Prince Edward Island,7.5
+2024-04-01,Nova Scotia,6.0
+2024-04-01,New Brunswick,7.1
+2024-04-01,Quebec,5.1
+2024-04-01,Ontario,6.8
+2024-04-01,Manitoba,5.5
+2024-04-01,Saskatchewan,5.8
+2024-04-01,Alberta,7.4
+2024-04-01,British Columbia,5.1
+2024-05-01,Canada,6.3
+2024-05-01,Newfoundland and Labrador,9.8
+2024-05-01,Prince Edward Island,7.4
+2024-05-01,Nova Scotia,6.6
+2024-05-01,New Brunswick,7.4
+2024-05-01,Quebec,5.2
+2024-05-01,Ontario,6.7
+2024-05-01,Manitoba,5.0
+2024-05-01,Saskatchewan,5.6
+2024-05-01,Alberta,7.2
+2024-05-01,British Columbia,5.5
+2024-06-01,Canada,6.4
+2024-06-01,Newfoundland and Labrador,9.5
+2024-06-01,Prince Edward Island,8.1
+2024-06-01,Nova Scotia,6.5
+2024-06-01,New Brunswick,7.5
+2024-06-01,Quebec,5.6
+2024-06-01,Ontario,7.0
+2024-06-01,Manitoba,5.5
+2024-06-01,Saskatchewan,5.5
+2024-06-01,Alberta,7.2
+2024-06-01,British Columbia,5.4
+2024-07-01,Canada,6.4
+2024-07-01,Newfoundland and Labrador,9.7
+2024-07-01,Prince Edward Island,8.5
+2024-07-01,Nova Scotia,6.8
+2024-07-01,New Brunswick,7.1
+2024-07-01,Quebec,5.6
+2024-07-01,Ontario,6.8
+2024-07-01,Manitoba,5.9
+2024-07-01,Saskatchewan,5.4
+2024-07-01,Alberta,7.1
+2024-07-01,British Columbia,5.7
+2024-08-01,Canada,6.6
+2024-08-01,Newfoundland and Labrador,10.3
+2024-08-01,Prince Edward Island,8.0
+2024-08-01,Nova Scotia,6.6
+2024-08-01,New Brunswick,6.3
+2024-08-01,Quebec,5.5
+2024-08-01,Ontario,7.2
+2024-08-01,Manitoba,5.7
+2024-08-01,Saskatchewan,5.5
+2024-08-01,Alberta,7.3
+2024-08-01,British Columbia,5.7
+2024-09-01,Canada,6.5
+2024-09-01,Newfoundland and Labrador,10.2
+2024-09-01,Prince Edward Island,6.5
+2024-09-01,Nova Scotia,6.4
+2024-09-01,New Brunswick,6.4
+2024-09-01,Quebec,5.4
+2024-09-01,Ontario,7.0
+2024-09-01,Manitoba,5.6
+2024-09-01,Saskatchewan,5.5
+2024-09-01,Alberta,7.4
+2024-09-01,British Columbia,5.9
+2024-10-01,Canada,6.6
+2024-10-01,Newfoundland and Labrador,10.4
+2024-10-01,Prince Edward Island,9.2
+2024-10-01,Nova Scotia,6.2
+2024-10-01,New Brunswick,6.7
+2024-10-01,Quebec,5.7
+2024-10-01,Ontario,7.1
+2024-10-01,Manitoba,6.0
+2024-10-01,Saskatchewan,6.0
+2024-10-01,Alberta,7.4
+2024-10-01,British Columbia,5.7
+2024-11-01,Canada,7.0
+2024-11-01,Newfoundland and Labrador,10.7
+2024-11-01,Prince Edward Island,8.0
+2024-11-01,Nova Scotia,6.3
+2024-11-01,New Brunswick,7.2
+2024-11-01,Quebec,5.9
+2024-11-01,Ontario,7.8
+2024-11-01,Manitoba,5.8
+2024-11-01,Saskatchewan,5.7
+2024-11-01,Alberta,7.6
+2024-11-01,British Columbia,5.9
+2024-12-01,Canada,6.7
+2024-12-01,Newfoundland and Labrador,10.3
+2024-12-01,Prince Edward Island,8.3
+2024-12-01,Nova Scotia,6.4
+2024-12-01,New Brunswick,7.6
+2024-12-01,Quebec,5.5
+2024-12-01,Ontario,7.5
+2024-12-01,Manitoba,6.3
+2024-12-01,Saskatchewan,5.6
+2024-12-01,Alberta,6.8
+2024-12-01,British Columbia,6.0
+2025-01-01,Canada,6.7
+2025-01-01,Newfoundland and Labrador,10.4
+2025-01-01,Prince Edward Island,7.3
+2025-01-01,Nova Scotia,6.1
+2025-01-01,New Brunswick,6.4
+2025-01-01,Quebec,5.5
+2025-01-01,Ontario,7.6
+2025-01-01,Manitoba,6.1
+2025-01-01,Saskatchewan,5.2
+2025-01-01,Alberta,6.8
+2025-01-01,British Columbia,6.0
+2025-02-01,Canada,6.6
+2025-02-01,Newfoundland and Labrador,10.5
+2025-02-01,Prince Edward Island,7.9
+2025-02-01,Nova Scotia,6.7
+2025-02-01,New Brunswick,7.4
+2025-02-01,Quebec,5.4
+2025-02-01,Ontario,7.4
+2025-02-01,Manitoba,6.1
+2025-02-01,Saskatchewan,5.3
+2025-02-01,Alberta,6.8
+2025-02-01,British Columbia,6.0
+2025-03-01,Canada,6.8
+2025-03-01,Newfoundland and Labrador,10.1
+2025-03-01,Prince Edward Island,7.7
+2025-03-01,Nova Scotia,6.1
+2025-03-01,New Brunswick,6.9
+2025-03-01,Quebec,5.8
+2025-03-01,Ontario,7.5
+2025-03-01,Manitoba,6.0
+2025-03-01,Saskatchewan,4.9
+2025-03-01,Alberta,7.2
+2025-03-01,British Columbia,6.1
+2025-04-01,Canada,6.9
+2025-04-01,Newfoundland and Labrador,9.7
+2025-04-01,Prince Edward Island,7.0
+2025-04-01,Nova Scotia,7.2
+2025-04-01,New Brunswick,6.9
+2025-04-01,Quebec,6.0
+2025-04-01,Ontario,7.8
+2025-04-01,Manitoba,5.4
+2025-04-01,Saskatchewan,4.4
+2025-04-01,Alberta,7.2
+2025-04-01,British Columbia,6.2
+2025-05-01,Canada,7.0
+2025-05-01,Newfoundland and Labrador,9.7
+2025-05-01,Prince Edward Island,8.5
+2025-05-01,Nova Scotia,6.5
+2025-05-01,New Brunswick,6.3
+2025-05-01,Quebec,5.8
+2025-05-01,Ontario,7.9
+2025-05-01,Manitoba,5.8
+2025-05-01,Saskatchewan,4.3
+2025-05-01,Alberta,7.4
+2025-05-01,British Columbia,6.5
+2025-06-01,Canada,6.9
+2025-06-01,Newfoundland and Labrador,9.6
+2025-06-01,Prince Edward Island,8.5
+2025-06-01,Nova Scotia,6.8
+2025-06-01,New Brunswick,7.4
+2025-06-01,Quebec,6.2
+2025-06-01,Ontario,7.8
+2025-06-01,Manitoba,5.5
+2025-06-01,Saskatchewan,4.9
+2025-06-01,Alberta,6.8
+2025-06-01,British Columbia,5.7
+2025-07-01,Canada,6.9
+2025-07-01,Newfoundland and Labrador,10.6
+2025-07-01,Prince Edward Island,8.6
+2025-07-01,Nova Scotia,6.9
+2025-07-01,New Brunswick,7.5
+2025-07-01,Quebec,5.5
+2025-07-01,Ontario,7.8
+2025-07-01,Manitoba,5.5
+2025-07-01,Saskatchewan,5.1
+2025-07-01,Alberta,7.9
+2025-07-01,British Columbia,6.0
+2025-08-01,Canada,7.1
+2025-08-01,Newfoundland and Labrador,10.7
+2025-08-01,Prince Edward Island,8.0
+2025-08-01,Nova Scotia,6.5
+2025-08-01,New Brunswick,7.7
+2025-08-01,Quebec,5.9
+2025-08-01,Ontario,7.7
+2025-08-01,Manitoba,5.8
+2025-08-01,Saskatchewan,4.8
+2025-08-01,Alberta,8.2
+2025-08-01,British Columbia,6.3
+2025-09-01,Canada,7.1
+2025-09-01,Newfoundland and Labrador,10.5
+2025-09-01,Prince Edward Island,9.5
+2025-09-01,Nova Scotia,6.2
+2025-09-01,New Brunswick,7.9
+2025-09-01,Quebec,5.7
+2025-09-01,Ontario,7.9
+2025-09-01,Manitoba,6.2
+2025-09-01,Saskatchewan,6.0
+2025-09-01,Alberta,7.7
+2025-09-01,British Columbia,6.4
+2025-10-01,Canada,6.9
+2025-10-01,Newfoundland and Labrador,10.2
+2025-10-01,Prince Edward Island,8.2
+2025-10-01,Nova Scotia,6.7
+2025-10-01,New Brunswick,7.7
+2025-10-01,Quebec,5.3
+2025-10-01,Ontario,7.6
+2025-10-01,Manitoba,5.9
+2025-10-01,Saskatchewan,5.5
+2025-10-01,Alberta,7.6
+2025-10-01,British Columbia,6.6
+2025-11-01,Canada,6.6
+2025-11-01,Newfoundland and Labrador,10.4
+2025-11-01,Prince Edward Island,7.6
+2025-11-01,Nova Scotia,6.6
+2025-11-01,New Brunswick,6.6
+2025-11-01,Quebec,5.1
+2025-11-01,Ontario,7.4
+2025-11-01,Manitoba,6.1
+2025-11-01,Saskatchewan,5.7
+2025-11-01,Alberta,6.5
+2025-11-01,British Columbia,6.4
+2025-12-01,Canada,6.8
+2025-12-01,Newfoundland and Labrador,10.5
+2025-12-01,Prince Edward Island,7.1
+2025-12-01,Nova Scotia,6.4
+2025-12-01,New Brunswick,6.5
+2025-12-01,Quebec,5.3
+2025-12-01,Ontario,7.9
+2025-12-01,Manitoba,5.7
+2025-12-01,Saskatchewan,6.4
+2025-12-01,Alberta,6.7
+2025-12-01,British Columbia,6.3
