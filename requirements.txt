@@ -3,3 +3,4 @@ numpy
 scikit-learn
 plotly
 jupyter
+streamlit>=1.50,<2
